@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,Price,StockQuantity,Supplier,Material,Rating,ManufacturedDate,Location
+201,Ceramic Mug,Kitchenware,250,50,Organic Crafts,Ceramic,4.5,2024-04-10,Pune
+202,Clay Vase,Home Decor,450,40,ClayHouse,Clay,4.3,2024-03-15,Mumbai
+203,Handmade Plate,Kitchenware,350,60,Organic Crafts,Ceramic,4.6,2024-04-20,Bangalore
+204,Terracotta Bowl,Kitchenware,300,55,Terracotta Hub,Terracotta,4.4,2024-02-28,Hyderabad
+205,Decor Pot,Home Decor,500,35,ClayHouse,Clay,4.2,2024-03-05,Chennai
+206,Serving Tray,Kitchenware,400,45,Organic Crafts,Wood,4.1,2024-04-01,Pune
+207,Tea Cup Set,Kitchenware,600,30,Handmade Co,Ceramic,4.7,2024-03-12,Delhi
+208,Flower Stand,Home Decor,700,20,Decor Studio,Metal,4.0,2024-01-25,Ahmedabad
+209,Kitchen Jar,Kitchenware,550,25,KitchenPro,Glass,4.3,2024-02-10,Surat
+210,Water Bottle,Kitchenware,650,15,Terracotta Hub,Steel,4.5,2024-04-05,Nagpur
