@@ -1,0 +1,11 @@
+EmployeeID,FirstName,LastName,Email,PhoneNumber,Department,Designation,Salary,DateOfJoining,Location
+101,Rahul,Sharma,rahul.sharma@hcl.com,9876543210,IT,Software Engineer,65000,2021-03-15,Pune
+102,Samiksha,Tamboli,samiksha.t@hcl.com,9876543211,Data,Data Engineer,85000,2022-01-10,Bangalore
+103,Ananya,Desai,ananya.desai@hcl.com,9876543212,HR,HR Executive,45000,2020-07-22,Hyderabad
+104,Vikram,Patil,vikram.patil@hcl.com,9876543213,Finance,Accountant,55000,2019-05-01,Chennai
+105,Arjun,Joshi,arjun.joshi@hcl.com,9876543214,IT,DevOps Engineer,90000,2021-11-18,Mumbai
+106,Pooja,Kale,pooja.kale@hcl.com,9876543215,Marketing,Marketing Analyst,60000,2022-09-30,Pune
+107,Rohan,Mehta,rohan.mehta@hcl.com,9876543216,Data,Azure Data Engineer,92000,2023-02-14,Bangalore
+108,Sheetal,Rao,sheetal.rao@hcl.com,9876543217,Sales,Sales Executive,48000,2020-12-05,Delhi
+109,Neha,More,neha.more@hcl.com,9876543218,IT,UI Developer,70000,2021-06-20,Pune
+110,Amit,Shinde,amit.shinde@hcl.com,9876543219,Operations,Operations Manager,95000,2018-09-10,Hyderabad
